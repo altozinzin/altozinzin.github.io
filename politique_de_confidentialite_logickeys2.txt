@@ -1,0 +1,144 @@
+POLITIQUE DE CONFIDENTIALITÉ — LOGIC KEYS 2
+(English version below)
+
+Dernière mise à jour : 28 novembre 2026
+Application : Logic Keys 2 (com.altozinzin.logickeys2)
+Éditeur et contact : contact.logickeys@gmail.com
+
+1. EN BREF
+Logic Keys 2 ne demande ni compte, ni nom, ni adresse e-mail. L'éditeur ne collecte
+aucune donnée permettant de vous identifier. Les publicités (Google AdMob) impliquent
+en revanche un traitement de données par Google, décrit ci-dessous.
+
+Le jeu s'adresse aux personnes de 13 ans et plus.
+
+2. DONNÉES CONSERVÉES SUR VOTRE APPAREIL
+Votre progression, vos vies, vos statistiques personnelles et vos réglages sont
+enregistrés sur votre appareil. Si la sauvegarde Android est activée, Google peut en
+conserver une copie dans votre compte Google afin de les restaurer après une
+réinstallation. L'éditeur n'y a pas accès.
+
+3. STATISTIQUES ANONYMES
+Pour améliorer le jeu, l'application peut envoyer à notre serveur des compteurs :
+première ouverture, étapes du tutoriel, niveaux atteints, échecs par niveau, scores du
+mode Hardcore, modes de jeu lancés, vidéos récompensées regardées, achat du jeu, ainsi
+que le numéro de version de l'application.
+Ces envois ne contiennent aucun identifiant (ni compte, ni identifiant d'appareil, ni
+identifiant publicitaire) et sont chiffrés (HTTPS). Seuls des totaux par jour sont
+conservés dans notre base : nous ne pouvons pas relier une statistique à une personne.
+Comme tout serveur web, le nôtre peut consigner temporairement l'adresse IP dans ses
+journaux techniques, à des fins de sécurité uniquement.
+Vous pouvez désactiver cet envoi à tout moment : Réglages > Statistiques anonymes.
+
+4. PUBLICITÉ (GOOGLE ADMOB)
+La version gratuite affiche des publicités plein écran et propose des vidéos
+récompensées fournies par Google AdMob. Google et ses partenaires peuvent traiter
+l'identifiant publicitaire de l'appareil, l'adresse IP (et la localisation approximative
+qui en découle), des informations techniques sur l'appareil et vos interactions avec les
+annonces, pour diffuser des annonces, mesurer leur efficacité et lutter contre la fraude.
+Dans l'Espace économique européen, au Royaume-Uni et en Suisse, votre consentement est
+demandé au lancement. Vous pouvez modifier votre choix à tout moment :
+Réglages > Choix de confidentialité des pubs. Vous pouvez aussi réinitialiser ou
+supprimer votre identifiant publicitaire dans les réglages d'Android.
+En savoir plus : https://policies.google.com/technologies/partner-sites
+Politique de Google : https://policies.google.com/privacy
+Après l'achat du jeu complet, aucune publicité n'est demandée ni affichée.
+
+5. ACHAT INTÉGRÉ ET SERVICES GOOGLE PLAY
+- Achat : le paiement est géré entièrement par Google Play. Nous ne recevons aucune
+  information bancaire ; l'application vérifie seulement si le jeu a été acheté.
+- Classement (Google Play Games), s'il est proposé : si vous vous connectez, votre profil
+  de joueur et vos scores Hardcore sont traités par Google et visibles selon vos réglages
+  Play Games.
+- Notation : la fenêtre de note affichée parfois est fournie par le Play Store.
+
+6. NOTIFICATIONS
+Avec votre autorisation, des rappels sont programmés directement sur votre appareil.
+Aucune donnée n'est envoyée pour cela. Vous pouvez les désactiver dans les réglages du
+jeu ou d'Android.
+
+7. AUTORISATIONS UTILISÉES
+Accès à Internet et à l'état du réseau (publicités, achat, statistiques), notifications,
+démarrage de l'appareil (reprogrammer les rappels), identifiant publicitaire (publicités),
+facturation Google Play.
+
+8. CONSERVATION, SUPPRESSION ET VOS DROITS
+Les données du jeu restent sur votre appareil jusqu'à la désinstallation ou l'effacement
+des données de l'application ; la sauvegarde Android se gère dans votre compte Google.
+Les compteurs anonymes sont conservés sans limite de durée car ils ne permettent
+d'identifier personne. Pour les données traitées par Google, exercez vos droits auprès de
+Google. Pour toute question ou demande (accès, effacement, opposition), écrivez à
+contact.logickeys@gmail.com. Vous pouvez aussi saisir votre autorité de protection des
+données (en France : la CNIL).
+
+9. MODIFICATIONS
+Cette politique peut évoluer. La date en tête indique la dernière version.
+
+
+=====================================================================================
+
+PRIVACY POLICY — LOGIC KEYS 2
+
+Last updated: 28 November 2026
+App: Logic Keys 2 (com.altozinzin.logickeys2)
+Publisher and contact: contact.logickeys@gmail.com
+
+1. SUMMARY
+Logic Keys 2 requires no account, name or e-mail address. The publisher collects no data
+that can identify you. Advertising (Google AdMob) does involve data processing by Google,
+described below.
+
+The game is intended for people aged 13 and over.
+
+2. DATA KEPT ON YOUR DEVICE
+Your progress, lives, personal statistics and settings are stored on your device. If
+Android backup is enabled, Google may keep a copy in your Google account to restore them
+after a reinstall. The publisher has no access to it.
+
+3. ANONYMOUS STATISTICS
+To improve the game, the app may send counters to our server: first launch, tutorial
+steps, levels reached, failures per level, Hardcore scores, game modes started, rewarded
+videos watched, purchase of the game, and the app version number.
+These messages contain no identifier (no account, device ID or advertising ID) and are
+encrypted (HTTPS). Only daily totals are stored in our database: we cannot link a figure
+to a person. Like any web server, ours may temporarily record IP addresses in technical
+logs, for security purposes only.
+You can turn this off at any time: Settings > Anonymous statistics.
+
+4. ADVERTISING (GOOGLE ADMOB)
+The free version shows full-screen ads and offers rewarded videos provided by Google
+AdMob. Google and its partners may process the device advertising ID, IP address (and the
+approximate location derived from it), technical device information and your interactions
+with ads, to serve ads, measure them and prevent fraud.
+In the European Economic Area, the United Kingdom and Switzerland, your consent is
+requested when the app starts. You can change your choice at any time:
+Settings > Ad privacy choices. You can also reset or delete your advertising ID in the
+Android settings.
+More information: https://policies.google.com/technologies/partner-sites
+Google privacy policy: https://policies.google.com/privacy
+After purchasing the full game, no ads are requested or shown.
+
+5. IN-APP PURCHASE AND GOOGLE PLAY SERVICES
+- Purchase: payment is handled entirely by Google Play. We receive no payment details; the
+  app only checks whether the game has been bought.
+- Leaderboard (Google Play Games), when available: if you sign in, your player profile and
+  Hardcore scores are processed by Google and shown according to your Play Games settings.
+- Rating: the rating window that sometimes appears is provided by the Play Store.
+
+6. NOTIFICATIONS
+With your permission, reminders are scheduled directly on your device. No data is sent for
+this. You can turn them off in the game settings or in Android.
+
+7. PERMISSIONS USED
+Internet and network state (ads, purchase, statistics), notifications, device start-up
+(to reschedule reminders), advertising ID (ads), Google Play billing.
+
+8. RETENTION, DELETION AND YOUR RIGHTS
+Game data stays on your device until you uninstall the app or clear its data; Android
+backup is managed in your Google account. Anonymous counters are kept indefinitely since
+they identify no one. For data processed by Google, exercise your rights with Google. For
+any question or request (access, erasure, objection), write to
+contact.logickeys@gmail.com. You may also contact your data protection authority.
+
+9. CHANGES
+This policy may be updated. The date at the top shows the latest version.
